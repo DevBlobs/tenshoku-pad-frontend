@@ -1,0 +1,404 @@
+{
+  "shared": {
+    "savingStatus": {
+      "saving": "Saving...",
+      "saved": "Saved",
+      "errorFallback": "Failed to save",
+      "retry": "Retry",
+      "retryAriaLabel": "Retry saving"
+    },
+    "tagInput": {
+      "defaultPlaceholder": "Add tag...",
+      "removeTagAriaLabel": "Remove {{tag}}"
+    },
+    "inlineEditableUrl": {
+      "addLink": "Add link",
+      "editUrlAriaLabel": "Edit URL",
+      "placeholder": "https://example.com"
+    },
+    "navigation": {
+      "links": {
+        "home": "Home",
+        "about": "About",
+        "jobs": "Jobs",
+        "applications": "Applications"
+      },
+      "auth": {
+        "loading": "Loading...",
+        "signIn": "Sign in",
+        "signUp": "Sign up",
+        "signOut": "Sign out"
+      },
+      "mobile": {
+        "closeMenu": "Close menu",
+        "openMenu": "Open menu"
+      }
+    },
+    "encryptedContentBoundary": {
+      "lockedTitle": "Your Data is Locked",
+      "unlockButton": "Unlock"
+    },
+    "unlockModal": {
+      "title": "Unlock to Continue",
+      "subtitle": "Enter your master password to unlock your encrypted data.",
+      "passwordLabel": "Master Password",
+      "unlockButton": "Unlock",
+      "unlocking": "Unlocking...",
+      "errorDefault": "Failed to unlock. Please try again.",
+      "errorNoKeys": "Encryption keys not found. Please set up your master password first.",
+      "errorInvalidMaterial": "Invalid encryption material received from server.",
+      "errorEnterPassword": "Please enter your password",
+      "resetLink": "Having trouble? Reset crypto setup",
+      "resetTitle": "Reset Crypto Setup",
+      "resetDescription": "This will generate a new encryption key pair. Your current password will be used for the new key. Any existing encrypted data will need to be re-encrypted.",
+      "resetNewPassword": "New Master Password",
+      "resetConfirmPassword": "Confirm Password",
+      "resetButton": "Reset",
+      "resetting": "Resetting...",
+      "resetCancel": "Cancel",
+      "resetErrorEnterPassword": "Please enter and confirm your password",
+      "resetErrorMismatch": "Passwords do not match",
+      "resetErrorTooShort": "Password must be at least 8 characters long",
+      "resetErrorDefault": "Failed to reset crypto setup",
+      "resetErrorFailedKeys": "Failed to retrieve new keys"
+    },
+    "passwordRequirements": {
+      "length": "Minimum 8 characters",
+      "lowercase": "At least one lowercase letter",
+      "uppercase": "At least one uppercase letter",
+      "number": "At least one number",
+      "special": "At least one special character"
+    }
+  },
+  "entities": {
+    "application": {
+      "statuses": {
+        "interested": "Interested",
+        "applied": "Applied",
+        "interview": "Interview",
+        "offer": "Offer",
+        "rejected": "Rejected",
+        "remove": "Remove"
+      },
+      "openJobPostingAriaLabel": "Open job posting"
+    },
+    "job": {
+      "card": {
+        "ignore": "Ignore",
+        "ignoring": "Ignoring...",
+        "ignored": "Ignored",
+        "saving": "Saving...",
+        "interested": "Interested",
+        "preview": "Preview"
+      }
+    }
+  },
+  "features": {
+    "jobPreview": {
+      "descriptionTitle": "Description",
+      "noDescription": "No description available.",
+      "descriptionTruncated": "\n\n[Description truncated due to length]",
+      "sourceLabel": "Source: {{source}}",
+      "ignore": "Ignore",
+      "ignoring": "Ignoring...",
+      "ignored": "Ignored",
+      "saving": "Saving...",
+      "interested": "Interested"
+    },
+    "jobImport": {
+      "modalTitle": "Import Job",
+      "urlStep": {
+        "placeholder": "Paste job URL...",
+        "parseButton": "Import",
+        "manualEntry": "Enter manually instead",
+        "invalidUrl": "Please enter a valid URL starting with http:// or https://"
+      },
+      "parsing": {
+        "detecting": "Detecting job listing...",
+        "detectingSource": "Parsing from {{source}}...",
+        "cancel": "Cancel",
+        "failed": "Failed to parse this job listing.",
+        "editManually": "Edit manually"
+      },
+      "divider": {
+        "or": "or"
+      },
+      "editStep": {
+        "companyLabel": "Company *",
+        "companyPlaceholder": "Enter company name",
+        "titleLabel": "Job Title *",
+        "titlePlaceholder": "Enter job title",
+        "sourceLabel": "Source",
+        "sourcePlaceholder": "e.g. LinkedIn, Japan Dev",
+        "descriptionLabel": "Description",
+        "descriptionPlaceholder": "Paste or enter the job description...",
+        "locationLabel": "Location",
+        "locationPlaceholder": "e.g. Tokyo, Japan",
+        "salaryLabel": "Salary",
+        "salaryPlaceholder": "¥10,000,000",
+        "statusLabel": "Status",
+        "statusInterested": "Interested",
+        "statusApplied": "Applied",
+        "sourceUrlLabel": "Source URL",
+        "saveButton": "Save Job",
+        "saving": "Saving...",
+        "cancelButton": "Cancel",
+        "requiredFields": "Company, title, and source are required.",
+        "saveFailed": "Failed to save job. Please try again."
+      }
+    }
+  },
+  "widgets": {
+    "jobDiscovery": {
+      "header": {
+        "discoverJobs": "Discover Jobs",
+        "jobs": "Jobs",
+        "subtitle": "Find your next opportunity"
+      },
+      "search": {
+        "placeholder": "Search by company, title, or skills...",
+        "locationsLabel": "Locations",
+        "locationsPlaceholder": "Add location...",
+        "tagsLabel": "Tags",
+        "tagsPlaceholder": "Add tag...",
+        "discoverButton": "Discover Jobs",
+        "searching": "Searching..."
+      },
+      "emptyStates": {
+        "searchingTitle": "Searching...",
+        "searchingText": "Finding the best opportunities for you",
+        "errorTitle": "Error",
+        "errorUnauthenticated": "Please log in to search for jobs",
+        "errorDefault": "Unable to load jobs right now.",
+        "noResultsTitle": "No jobs found.",
+        "noResultsText": "Try adjusting your search or filters",
+        "initialTitle": "Ready to search",
+        "initialText": "Enter your criteria above to discover jobs"
+      },
+      "filterSummary": {
+        "allJobs": "All jobs",
+        "moreCount": "+{{count}} more",
+        "jobCount": "{{count}} jobs",
+        "edit": "Edit",
+        "close": "Close"
+      },
+      "compactFilter": {
+        "applyFilters": "Apply Filters",
+        "searching": "Searching...",
+        "cancel": "Cancel"
+      },
+      "loadMore": {
+        "loading": "Loading...",
+        "loadMore": "Load More"
+      },
+      "popularTags": ["Remote", "Startup", "English", "Finance", "Senior", "React", "TypeScript"]
+    }
+  },
+  "pages": {
+    "landing": {
+      "hero": {
+        "logoJa": "転職パッド",
+        "logoEn": "Tenshoku Pad",
+        "tagline1": "No ads. No recruiters. No data selling.",
+        "tagline2": "Just a tool for people who want a better job.",
+        "cta": "Find your next job"
+      },
+      "principles": {
+        "heading": "Built differently",
+        "openSource": {
+          "title": "Open Source",
+          "text": "Built with transparency"
+        },
+        "yourData": {
+          "title": "Your Data",
+          "text": "End-to-end encrypted with your keys"
+        },
+        "noSpam": {
+          "title": "No Spam",
+          "text": "No ads. No recruiters. No one will contact you"
+        },
+        "forYou": {
+          "title": "For You",
+          "text": "Built for workers, not companies"
+        }
+      },
+      "grind": {
+        "problemHeading": "Getting an offer is a grind",
+        "problemP1": "Getting a good job isn't a single application.",
+        "problemP2": "It's dozens. Sometimes hundreds.",
+        "problemP3": "Applications, follow-ups, interviews, notes, rejections — over and over again.",
+        "problemP4": "It's messy, exhausting, and hard to keep track of.",
+        "solutionHeading": "Built to handle the grind",
+        "solutionIntro": "This tool helps you stay organized through the entire process:",
+        "solutionLi1": "Track every application",
+        "solutionLi2": "Keep notes for each opportunity",
+        "solutionLi3": "Stay focused and consistent",
+        "solutionClosing": "So you can move faster — and get to your offer sooner."
+      },
+      "cta": {
+        "heading": "Built for workers. Supported by the community.",
+        "text": "If you believe in this approach and want to support the project, consider buying me a coffee.",
+        "button": "Buy me a coffee"
+      }
+    },
+    "about": {
+      "title": "About Tenshoku Pad",
+      "subtitle": "A simple tool for job seekers who want control over their data.",
+      "p1": "TenshokuPad started from a simple problem: job hunting is stressful, fragmented, and often unnecessarily complicated.",
+      "p2": "I'm Dmitry Malyshev, an independent developer living in Japan. Like many other people, I've spent countless hours searching for jobs, rewriting resumes, tracking applications, preparing documents, and trying to stay organized throughout the entire process.",
+      "p3": "Over time, I realized that many existing platforms focus more on recruiters, ads, and engagement metrics than on the actual experience of the person searching for work.",
+      "p4": "So I started building TenshokuPad.",
+      "p5": "The goal is simple: create a tool that helps people manage their job search in a calmer, cleaner, and more private way.",
+      "p6": "No endless recruiter spam.",
+      "p7": "No selling user data.",
+      "p8": "No unnecessary complexity.",
+      "p9": "Just tools that help people move forward.",
+      "p10": "TenshokuPad is still evolving, and many ideas are experimental, but the project is built openly through real-world experience, learning, and iteration.",
+      "thanks": "Thanks for being here. 🚀"
+    },
+    "masterPasswordSetup": {
+      "title": "Set up your Master Password",
+      "description": "This password will be used to encrypt and decrypt your sensitive data.",
+      "warning": {
+        "critical": "CRITICAL:",
+        "text": "This password cannot be recovered. If you lose it, you will lose access to all your encrypted resumes and notes permanently."
+      },
+      "form": {
+        "masterPasswordLabel": "Master Password",
+        "masterPasswordPlaceholder": "Enter a strong password",
+        "strengthLabel": "Strength:",
+        "passwordRequirementsTitle": "Password requirements:",
+        "passwordRecommendation": "We recommend using a long passphrase or a password manager.",
+        "confirmPasswordLabel": "Confirm Master Password",
+        "confirmPasswordPlaceholder": "Repeat your master password",
+        "confirmMismatch": "Passwords do not match",
+        "acknowledgeLabel": "I understand that my data is unrecoverable without this password.",
+        "submitButton": "Secure My Data",
+        "submitting": "Setting up..."
+      },
+      "validation": {
+        "requirementsNotMet": "Please meet all password requirements.",
+        "passwordsMismatch": "Passwords do not match.",
+        "acknowledgeRequired": "Please acknowledge the security warning.",
+        "setupFailed": "Failed to set up master password."
+      }
+    },
+    "applications": {
+      "header": {
+        "title": "Application Tracker",
+        "subtitle": "Track your job applications and their status"
+      },
+      "loading": "Loading applications...",
+      "errorPrefix": "Error:",
+      "pipeline": {
+        "title": "Pipeline",
+        "subtitle": "Track your job applications and their progress",
+        "emptyStage": "No applications in this stage yet",
+        "importButton": "Import Job"
+      },
+      "tabs": {
+        "pipeline": "Pipeline",
+        "rejected": "Rejected",
+        "ignored": "Ignored"
+      },
+      "rejected": {
+        "empty": "No rejected applications"
+      },
+      "ignored": {
+        "empty": "No ignored applications"
+      },
+      "list": {
+        "empty": "No applications yet. Add your first application to get started!"
+      },
+      "form": {
+        "title": "Add New Application",
+        "companyLabel": "Company *",
+        "companyPlaceholder": "Enter company name",
+        "positionLabel": "Position *",
+        "positionPlaceholder": "Enter job position",
+        "statusLabel": "Status",
+        "salaryLabel": "Salary",
+        "salaryPlaceholder": "¥10,000,000",
+        "urlLabel": "Position URL",
+        "urlPlaceholder": "https://...",
+        "dateLabel": "Date Applied",
+        "cancelButton": "Cancel",
+        "submitButton": "Add Application",
+        "submitting": "Creating...",
+        "encryptionError": "Encryption not available. Please ensure your account is set up correctly.",
+        "createFailed": "Failed to create application"
+      }
+    },
+    "applicationDetail": {
+      "notFound": {
+        "title": "Application Not Found",
+        "text": "The application you're looking for doesn't exist.",
+        "backButton": "Back to Applications"
+      },
+      "backLink": "← Back to Applications",
+      "sections": {
+        "status": "Status",
+        "changeStatus": "Change Status",
+        "company": "Company name",
+        "position": "Position",
+        "salary": "Salary",
+        "addSalary": "Add salary",
+        "location": "Location",
+        "addLocation": "Add location",
+        "applicationDate": "Application Date",
+        "resumeLink": "Resume Link",
+        "addResumeLink": "Add resume link",
+        "coverLetterLink": "Cover Letter Link",
+        "addCoverLetterLink": "Add cover letter link",
+        "description": "Description",
+        "addDescription": "Add description",
+        "coverLetter": "Cover Letter"
+      },
+      "actions": {
+        "edit": "Edit",
+        "delete": "Delete Application"
+      },
+      "cards": {
+        "collapse": "Collapse",
+        "expand": "Expand"
+      },
+      "placeholders": {
+        "noCoverLetter": "No cover letter uploaded yet",
+        "coverLetter": "Cover Letter",
+        "coverLetterDesc": "Write or upload your cover letter",
+        "resume": "Resume",
+        "resumeDesc": "Attach your resume or CV",
+        "links": "Links & Portfolio",
+        "linksDesc": "Add portfolio links and references",
+        "activity": "Activity Timeline",
+        "activityDesc": "Track updates and interactions",
+        "comingSoon": "Coming soon"
+      },
+      "confirmDelete": "Are you sure you want to delete this application?",
+      "interviewPreparation": {
+        "title": "Interview Preparation",
+        "loading": "Loading preparation checklist...",
+        "error": "Failed to load preparation checklist",
+        "retry": "Retry"
+      }
+    },
+    "applicationNotes": {
+      "title": "Notes",
+      "placeholder": "Add notes about this application... interviews, contacts, follow-ups, etc.",
+      "saveError": "Failed to save notes. Please try again.",
+      "loading": "Loading notes..."
+    }
+  },
+  "app": {
+    "routes": {
+      "signingIn": "Signing in...",
+      "signingInSubtext": "Please wait while we verify your authentication",
+      "loading": "Loading...",
+      "loadingCryptoSubtext": "Please wait while we check your encryption setup",
+      "loadingAuthSubtext": "Please wait while we verify your authentication"
+    },
+    "encryptedBoundaryReasons": {
+      "applications": "Unlock to view your applications"
+    }
+  }
+}

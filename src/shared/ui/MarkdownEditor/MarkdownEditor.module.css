@@ -1,0 +1,164 @@
+.root {
+  width: 100%;
+  min-height: 500px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.root :global(.milkdown) {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.root :global(.ProseMirror) {
+  outline: none;
+  min-height: 500px;
+  flex: 1;
+  padding: 16px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+  font-family: var(--sans), serif;
+}
+
+.root :global(.ProseMirror) :global(p.is-editor-empty:first-child)::before {
+  color: var(--text);
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.root :global(.ProseMirror):focus {
+  outline: none;
+}
+
+/* Headings */
+.root :global(.ProseMirror) h1,
+.root :global(.ProseMirror) h2,
+.root :global(.ProseMirror) h3,
+.root :global(.ProseMirror) h4,
+.root :global(.ProseMirror) h5,
+.root :global(.ProseMirror) h6 {
+  font-weight: 600;
+  color: var(--text-h);
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+  line-height: 1.2;
+}
+
+.root :global(.ProseMirror) h1 {
+  font-size: 2em;
+}
+
+.root :global(.ProseMirror) h2 {
+  font-size: 1.5em;
+}
+
+.root :global(.ProseMirror) h3 {
+  font-size: 1.25em;
+}
+
+/* Lists */
+.root :global(.ProseMirror) ul,
+.root :global(.ProseMirror) ol {
+  padding-left: 1.5em;
+  margin: 0.5em 0;
+}
+
+.root :global(.ProseMirror) li {
+  margin: 0.25em 0;
+}
+
+.root :global(.ProseMirror) li > p {
+  margin: 0;
+}
+
+/* Code */
+.root :global(.ProseMirror) code {
+  background: var(--code-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: var(--mono), serif;
+  font-size: 0.9em;
+}
+
+.root :global(.ProseMirror) pre {
+  background: var(--code-bg);
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1em 0;
+}
+
+.root :global(.ProseMirror) pre code {
+  background: none;
+  padding: 0;
+}
+
+/* Links */
+.root :global(.ProseMirror) a {
+  color: var(--accent);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.root :global(.ProseMirror) a:hover {
+  opacity: 0.8;
+}
+
+/* Blockquotes */
+.root :global(.ProseMirror) blockquote {
+  border-left: 3px solid var(--accent);
+  padding-left: 1em;
+  margin: 1em 0;
+  color: var(--text);
+  opacity: 0.8;
+}
+
+/* Horizontal rule */
+.root :global(.ProseMirror) hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 2em 0;
+}
+
+/* Paragraphs */
+.root :global(.ProseMirror) p {
+  margin: 0.5em 0;
+}
+
+.root :global(.ProseMirror) p:first-child {
+  margin-top: 0;
+}
+
+.root :global(.ProseMirror) p:last-child {
+  margin-bottom: 0;
+}
+
+/* Strong and emphasis */
+.root :global(.ProseMirror) strong {
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.root :global(.ProseMirror) em {
+  font-style: italic;
+}
+
+/* Selection */
+.root :global(.ProseMirror) ::selection {
+  background: var(--accent-bg);
+}
+
+/* Placeholder support */
+.root :global(.ProseMirror) p:empty::before {
+  content: attr(data-placeholder);
+  color: var(--text);
+  opacity: 0.5;
+  cursor: text;
+}

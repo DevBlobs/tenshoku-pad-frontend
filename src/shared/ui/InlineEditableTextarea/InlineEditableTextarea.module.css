@@ -1,0 +1,121 @@
+.root {
+  position: relative;
+}
+
+.editable {
+  cursor: pointer;
+  color: var(--text);
+  white-space: pre-wrap;
+  word-break: break-word;
+  transition: color 0.15s ease;
+}
+
+.editable:hover {
+  color: var(--accent);
+}
+
+.editBtn {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--text);
+  opacity: 0.4;
+  cursor: pointer;
+  transition: opacity 0.15s ease, color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.editBtn:hover {
+  opacity: 0.7;
+  color: var(--accent);
+}
+
+.placeholder {
+  background: none;
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: var(--text);
+  opacity: 0.5;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+  font-family: var(--sans), serif;
+  text-align: left;
+  width: 100%;
+  display: block;
+}
+
+.placeholder:hover {
+  opacity: 0.8;
+  color: var(--accent);
+  border-color: var(--accent-border);
+}
+
+.textarea {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--text-h);
+  font-size: inherit;
+  font-family: var(--sans), serif;
+  padding: 8px 12px;
+  outline: none;
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  transition: border-color 0.15s ease;
+  line-height: 1.5;
+}
+
+.textarea:focus {
+  border-color: var(--accent);
+}
+
+.textarea::placeholder {
+  color: var(--text);
+  opacity: 0.4;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+.saveBtn {
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.saveBtn:hover {
+  opacity: 0.9;
+}
+
+.cancelBtn {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 16px;
+  font-size: 14px;
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.cancelBtn:hover {
+  border-color: var(--accent-border);
+  color: var(--accent);
+}

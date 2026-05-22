@@ -1,0 +1,55 @@
+.about-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.about-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 56px 24px 32px;
+  text-align: center;
+}
+
+.about-hero h1 {
+  font: 700 200%/120% var(--heading);
+  margin: 0 0 16px 0;
+  color: var(--text-h);
+}
+
+.about-hero p {
+  font: 400 125%/150% var(--sans);
+  margin: 0;
+  color: var(--text);
+  max-width: 500px;
+}
+
+.about-content {
+  padding: 32px 24px 80px;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.about-content p {
+  font: 400 112.5%/155% var(--sans);
+  margin: 0 0 32px 0;
+  color: var(--text);
+}
+
+.about-content p.thanks {
+  margin-top: 48px;
+  font-size: 125%;
+  color: var(--accent);
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .about-hero {
+    padding: 40px 16px 24px;
+  }
+
+  .about-content {
+    padding: 32px 16px;
+  }
+}

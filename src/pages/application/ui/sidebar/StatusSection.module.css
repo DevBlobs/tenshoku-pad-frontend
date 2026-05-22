@@ -1,0 +1,12 @@
+.card {
+  padding: var(--space-md);
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 16px;
+  margin-bottom: var(--space-md);
+}

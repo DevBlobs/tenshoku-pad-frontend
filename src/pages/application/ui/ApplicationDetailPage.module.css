@@ -1,0 +1,144 @@
+.root {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--space-xl) var(--space-lg);
+  min-height: calc(100vh - 65px);
+}
+
+/* Header */
+.header {
+  margin-bottom: var(--space-xl);
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: var(--space-md);
+  transition: opacity 0.2s ease;
+}
+
+.back:hover {
+  opacity: 0.8;
+}
+
+.headerContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.companyName {
+  font-size: 32px !important;
+  font-weight: 600 !important;
+  color: var(--text-h) !important;
+  margin: 0 !important;
+}
+
+.positionName {
+  font-size: 20px !important;
+  color: var(--text) !important;
+  margin: 0 !important;
+}
+
+.url {
+  margin-top: var(--space-sm);
+}
+
+/* 2-column layout */
+.body {
+  display: flex;
+  gap: var(--space-xl);
+  align-items: flex-start;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-lg);
+  align-items: flex-start;
+}
+
+
+/* Not found state */
+.notFound {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.notFound h1 {
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 var(--space-md);
+}
+
+.notFound p {
+  font-size: 18px;
+  color: var(--text);
+  margin: 0 0 var(--space-xl);
+}
+
+.notFoundButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-family: var(--sans), serif;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  color: var(--bg);
+  background: var(--accent);
+  transition: all 0.2s ease;
+}
+
+.notFoundButton:hover {
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 1023px) {
+  .body {
+    flex-direction: column;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .root {
+    padding: var(--space-lg) var(--space-md);
+  }
+
+  .companyName {
+    font-size: 24px !important;
+  }
+
+  .positionName {
+    font-size: 17px !important;
+  }
+
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .prepColumn {
+    order: -1;
+  }
+}

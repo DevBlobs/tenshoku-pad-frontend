@@ -1,0 +1,152 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-width: 420px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+/* Import section */
+.importSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.urlRow {
+  display: flex;
+  gap: 8px;
+}
+
+.urlInput {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 14px;
+  font-family: var(--mono);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-h);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.urlInput:focus {
+  border-color: var(--accent);
+}
+
+.urlInput::placeholder {
+  color: var(--text);
+  opacity: 0.5;
+}
+
+.parseButton {
+  flex-shrink: 0;
+}
+
+.parsingHint {
+  font-size: 13px;
+  color: var(--text);
+  margin: 0;
+  opacity: 0.7;
+}
+
+.parseError {
+  font-size: 13px;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* Divider with OR */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.dividerText {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+/* Fields */
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.fieldError {
+  color: var(--accent);
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+/* Footer */
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+}
+
+/* Description textarea */
+.textareaWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.textareaLabel {
+  font-family: var(--sans), serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px 14px;
+  font-family: var(--sans), serif;
+  font-size: 16px;
+  color: var(--text-h);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.5;
+  outline: none;
+}
+
+.textarea:focus {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 3px var(--accent-bg);
+}
+
+.textarea::placeholder {
+  color: var(--text);
+  opacity: 0.6;
+}
+
+.textarea:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  background: var(--code-bg);
+}

@@ -1,0 +1,92 @@
+.root {
+  display: flex;
+  align-items: baseline;
+  min-height: 24px;
+  flex: 1;
+  min-width: 0;
+}
+
+.text {
+  color: inherit;
+}
+
+.editable {
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.editable:hover {
+  color: var(--accent);
+}
+
+.editBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin-left: 6px;
+  color: var(--text);
+  opacity: 0.25;
+  cursor: pointer;
+  transition: opacity 0.15s ease, color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.root:hover .editBtn {
+  opacity: 0.6;
+}
+
+.editBtn:hover {
+  color: var(--accent);
+}
+
+.placeholder {
+  background: none;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  color: var(--text);
+  opacity: 0.35;
+  font-size: inherit;
+  font-family: var(--sans), serif;
+  cursor: pointer;
+  transition: opacity 0.15s ease, color 0.15s ease;
+}
+
+.placeholder:hover {
+  opacity: 0.6;
+  color: var(--accent);
+}
+
+.input {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-h);
+  font-size: inherit;
+  font-family: var(--sans), serif;
+  font-weight: inherit;
+  line-height: inherit;
+  padding: 0 0 1px;
+  outline: none;
+  width: 100%;
+  min-width: 0;
+  transition: border-color 0.15s ease;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.input:focus {
+  border-bottom-color: var(--accent-border);
+}
+
+.input::placeholder {
+  color: var(--text);
+  opacity: 0.35;
+}
+
+.editing {
+  flex: 1;
+  min-width: 0;
+}

@@ -1,0 +1,80 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  font-family: var(--sans), serif;
+  font-size: 16px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.root:focus {
+  outline: 2px solid var(--accent-border);
+  outline-offset: 2px;
+}
+
+.root:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.primary {
+  color: var(--bg);
+  background: var(--accent);
+}
+
+.primary:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.secondary {
+  color: var(--text);
+  background: var(--social-bg);
+  border-color: var(--border);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--code-bg);
+}
+
+.danger {
+  color: #dc2626;
+  background: rgba(220, 38, 38, 0.1);
+  border-color: rgba(220, 38, 38, 0.3);
+}
+
+.danger:hover:not(:disabled) {
+  background: rgba(220, 38, 38, 0.2);
+  border-color: rgba(220, 38, 38, 0.5);
+}
+
+.outline {
+  color: var(--accent);
+  background: transparent;
+  border-color: var(--accent-border);
+  opacity: 0.85;
+}
+
+.outline:hover:not(:disabled) {
+  background: var(--accent-bg);
+  opacity: 1;
+}
+
+.workspace {
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--border);
+  opacity: 0.9;
+}
+
+.workspace:hover:not(:disabled) {
+  background: rgba(185, 28, 28, 0.08);
+  border-color: var(--accent-border);
+  color: var(--text-h);
+  opacity: 1;
+}

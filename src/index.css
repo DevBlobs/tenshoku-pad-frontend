@@ -1,0 +1,73 @@
+:root {
+  /* Zinc-based muted palette */
+  --text: #a1a1aa;
+  --text-muted: #71717a;
+  --text-h: #fafafa;
+  --bg: #09090b;
+  --bg-elevated: #18181b;
+  --border: #27272a;
+  --border-subtle: #1f1f22;
+  --code-bg: #1f1f22;
+  --accent: #b91c1c;
+  --accent-bg: rgba(185, 28, 28, 0.08);
+  --accent-border: rgba(185, 28, 28, 0.3);
+  --social-bg: rgba(39, 39, 42, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.3) 0 10px 15px -3px, rgba(0, 0, 0, 0.15) 0 4px 6px -2px;
+  --shadow-subtle:
+    rgba(0, 0, 0, 0.2) 0 2px 8px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  /* Spacing system for rhythm */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+
+  /* Subtle border variations for hierarchy */
+  --border-softer: rgba(255, 255, 255, 0.04);
+
+  /* Custom scrollbar (subtle) */
+  --scrollbar-width: 8px;
+  --scrollbar-thumb: rgba(255, 255, 255, 0.15);
+  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.2);
+
+  /* Subtle blur for sticky header only */
+  --blur-subtle: blur(8px);
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}

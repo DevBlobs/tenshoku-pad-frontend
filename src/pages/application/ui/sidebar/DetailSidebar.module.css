@@ -1,0 +1,37 @@
+.sidebar {
+  width: 300px;
+  min-width: 280px;
+  position: sticky;
+  top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+}
+
+@media (max-width: 1023px) {
+  .sidebar {
+    width: 100%;
+    min-width: unset;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+  }
+
+  .sidebar > * {
+    flex: 1;
+    min-width: 200px;
+  }
+}
+
+@media (max-width: 767px) {
+  .sidebar {
+    flex-direction: column;
+  }
+
+  .sidebar > * {
+    min-width: unset;
+  }
+}

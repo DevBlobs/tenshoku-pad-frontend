@@ -1,0 +1,144 @@
+.title {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.jobTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.company {
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.content {
+  /* Constrained height with internal scrolling for long descriptions */
+  max-height: 60vh;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+
+  /* Custom scrollbar styling */
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.content::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.content::-webkit-scrollbar-thumb {
+  background-color: var(--border);
+  border-radius: 3px;
+}
+
+.content::-webkit-scrollbar-thumb:hover {
+  background-color: var(--text);
+}
+
+.metadata {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.metadataItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
+.metadataItem svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.sourceLink {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.sourceLink:hover {
+  text-decoration: underline;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tag {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: 1rem;
+  font-size: 0.8rem;
+  color: var(--accent);
+}
+
+.description {
+  margin-top: 1rem;
+}
+
+.descriptionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 0.75rem;
+}
+
+.descriptionText {
+  color: var(--text);
+  line-height: 1.6;
+  white-space: pre-wrap; /* Preserve formatting for plain text */
+  word-break: break-word;
+}
+
+.footer {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.primaryButton {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border-color: #e5e7eb !important;
+}
+
+.primaryButton:hover:not(:disabled) {
+  background: #f9fafb !important;
+  border-color: #d1d5db !important;
+}
+
+.primaryButton:disabled {
+  opacity: 0.6 !important;
+  cursor: not-allowed;
+  background: #f3f4f6 !important;
+  color: #6b7280 !important;
+}
+
+.buttonIgnoring {
+  background: transparent !important;
+  color: #ef4444 !important;
+  border-color: #ef4444 !important;
+}
+
+.buttonIgnoring:disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed;
+}
